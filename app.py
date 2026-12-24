@@ -3,7 +3,7 @@ import pandas as pd
 
 @st.cache_data
 def load():
-    o = pd.read_csv("C:/PROJECT/Zippto-Night-Owl/notebooks/orders_clean.csv.gz", parse_dates=["created_at"])
+    o = pd.read_csv("C:/PROJECT/Zippto-Night-Owl/notebooks/orders_clean.csv", parse_dates=["created_at"])
     assign = pd.read_csv("C:/PROJECT/Zippto-Night-Owl/notebooks/experiment_assignment.csv")
     o["group"] = o["customer_id"].map(assign.set_index("customer_id")["experiment_group"])
     o["band"] = pd.cut(o["created_at"].dt.hour, [-1, 3, 9, 15, 21, 23],
