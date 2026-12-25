@@ -3,9 +3,8 @@
 Analysis of 16 weeks of orders from a 10-minute grocery app that launched midnight-to-4 AM delivery in 4 cities.
 
 - Live dashboard: "https://rahul-patra-xi-zippto-night-owl-app-7blkup.streamlit.app/"
-- Report (PDF): ADD-YOUR-REPORT-LINK
-- CFO memo:[cfo_memo.pdf]
-- Notebook: [zippto_analysis.ipynb]
+- Report (PDF): "https://drive.google.com/file/d/10c17fNJgzprYiVKxKwbPxSZT11CjklIi/view?usp=drive_link"
+- Notebook: [Zippto_analysis.ipynb](Zippto_analysis.ipynb)
 
 ## Key findings (since launch, 28 September 2026)
 
